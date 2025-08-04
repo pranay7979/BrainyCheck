@@ -1,0 +1,8 @@
+for Backend
+cd backend
+run app.py
+
+for Frontend
+cd client
+cd my-app
+npm run dev

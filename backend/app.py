@@ -15,7 +15,6 @@ cred = credentials.Certificate("firebase-key.json")
 firebase_admin.initialize_app(cred)
 db = firestore.client()
 
-
 app = Flask(__name__)
 CORS(app)
 
