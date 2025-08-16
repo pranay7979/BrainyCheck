@@ -59,9 +59,9 @@ const AdminDashboard = () => {
 
         const doctors = allUsersData.filter(user => user.role === "doctor");
         const receptionists = allUsersData.filter(user => user.role === "receptionist");
-        const regularUsers = allUsersData.filter(user => user.role !== "doctor" && user.role !== "receptionist");
+        const regularUsers = allUsersData.filter(user => user.role !== "doctor" && (user.role !== "receptionist"&&user.role !== "admin"));
 
-        setTotalUsers(allUsersData.length);
+        setTotalUsers(regularUsers.length);
         setTotalDoctors(doctors.length);
         setTotalReceptionists(receptionists.length);
 

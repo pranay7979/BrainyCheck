@@ -44,7 +44,7 @@ const Signup = () => {
         phone: form.phone,
         uid: userCred.user.uid,
         createdAt: new Date(),
-        role: "user", // default user role
+        role: "admin", // default user role
       });
 
       navigate("/login");
