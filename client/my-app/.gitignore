@@ -8,6 +8,7 @@ pnpm-debug.log*
 lerna-debug.log*
 
 run.txt
+firebase-key.json
 
 node_modules/
 .env
